@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_merge_race_aa",
+  "source_file": "scripts/prepare-sof-for-nsrr.sas",
+  "source_blob_sha": "a946dfb3e5b5f0adc965e046db01e93bc60f0e96",
+  "source_commit": "5dcd6a0c25bde98069e7cc8ccaa76773a7a4d863",
+  "tier": "real_data",
+  "notes": "The race=2 'aa' per-visit MERGE block (lines 92-99) reproduced verbatim: 7-way MERGE BY id, race assignment, subsetting IF on V8FOLALL. The seven per-visit source datasets the MERGE reads were added inline as small id-keyed samples carrying the columns the original keep-lists select. Follow-up values are all valid so the subsetting result is engine-agnostic."
+}

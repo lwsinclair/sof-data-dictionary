@@ -1,0 +1,24 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA sof_psg_events
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote sof_psg_events (2 rows, 73 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA sof_resp_metrics
+
+
+NOTE: Read 2 rows from sof_psg_events.
+NOTE: Wrote sof_resp_metrics (2 rows, 96 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=sof_resp_metrics
+
+NOTE: PROC PRINT completed: 2 observations printed, 10 variables

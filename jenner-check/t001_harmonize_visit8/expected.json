@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-15T10:05:00Z",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 5 rows from DATALINES.",
+    "NOTE: Wrote sof_all_wo_nmiss (5 rows, 24 columns).",
+    "NOTE: Wrote sof_harmonized (5 rows, 26 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 26 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

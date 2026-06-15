@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_ahi_pslp_formulas",
+  "source_file": "scripts/prepare-sof-for-nsrr.sas",
+  "source_blob_sha": "a946dfb3e5b5f0adc965e046db01e93bc60f0e96",
+  "source_commit": "5dcd6a0c25bde98069e7cc8ccaa76773a7a4d863",
+  "tier": "real_data",
+  "notes": "AHI (ahi_a0h3..ahi_c0h4a, cent_obs_ratio) and percent-sleep-time pslp_* formulas (lines 300-398) reproduced verbatim. A two-subject sample supplying the 73 PSG event-count and average-event-duration inputs the formulas read was added inline. Jenner's ahi_a0h3 (11.6667) and cent_obs_ratio (0.9615) match the formulas exactly."
+}

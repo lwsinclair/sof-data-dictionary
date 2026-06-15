@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_harmonized_qc",
+  "source_file": "scripts/prepare-sof-for-nsrr.sas",
+  "source_blob_sha": "a946dfb3e5b5f0adc965e046db01e93bc60f0e96",
+  "source_commit": "5dcd6a0c25bde98069e7cc8ccaa76773a7a4d863",
+  "tier": "real_data",
+  "notes": "The 'checking harmonized datasets' QC block (lines 653-683): PROC MEANS over the 19 continuous nsrr_* variables and PROC FREQ over the 5 categorical nsrr_* variables, statements and variable lists verbatim. Run against a sof_harmonized built here by the repo's own harmonization recodes on a 5-row sample. The upstream DATA= named the MESA sister dataset (copy-paste artifact); corrected to sof_harmonized so the QC runs on this pipeline's output."
+}

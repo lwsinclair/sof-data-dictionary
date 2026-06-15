@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-15T10:15:00Z",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote v8aamedhx (3 rows, 10 columns).",
+    "NOTE: Wrote v8aaendpt (3 rows, 2 columns).",
+    "NOTE: Wrote aa (3 rows, 21 columns).",
+    "NOTE: PROC PRINT completed: 3 observations printed, 21 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

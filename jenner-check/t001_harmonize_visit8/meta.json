@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_harmonize_visit8",
+  "source_file": "scripts/prepare-sof-for-nsrr.sas",
+  "source_blob_sha": "a946dfb3e5b5f0adc965e046db01e93bc60f0e96",
+  "source_commit": "5dcd6a0c25bde98069e7cc8ccaa76773a7a4d863",
+  "tier": "real_data",
+  "notes": "sof_harmonized DATA step (the 'create harmonized datasets' block, lines 473-647) reproduced verbatim. A 5-row sof_all_wo_nmiss sample standing in for the combined SOF Visit 8 extract was added inline (column types per the SOF data dictionary). Exercises the real age/sex/race/smoker recodes, nsrr_flag_spsw mapping, AHI and sleep-architecture variable assignment, formats, and keep list."
+}
